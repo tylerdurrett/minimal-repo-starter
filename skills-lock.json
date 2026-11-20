@@ -73,6 +73,12 @@
       "skillPath": "skills/explainer-video/SKILL.md",
       "computedHash": "2d989895d5e359a69c825ac9959f1b81771e540243f7bb8fe35139ac913fa069"
     },
+    "grill-me": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/grill-me/SKILL.md",
+      "computedHash": "784f0dbb7403b0f00324bce9a112f715342777a0daee7bbb7385f9c6f0a170ea"
+    },
     "grill-with-docs": {
       "source": "tylerdurrett/skills",
       "sourceType": "github",
@@ -84,6 +90,12 @@
       "sourceType": "github",
       "skillPath": "skills/grilling/SKILL.md",
       "computedHash": "e215a8cf9f3e192ca610668eb3db02c1ef1fe41f1a3575b0d6d7e6b98d204c56"
+    },
+    "how-to-use": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/how-to-use/SKILL.md",
+      "computedHash": "591af4d05241ba3a53b749aaba6e8ae8db724873010d1cbb9a34a94769d53dc2"
     },
     "humanize": {
       "source": "tylerdurrett/skills",
@@ -103,6 +115,12 @@
       "skillPath": "skills/openrouter/SKILL.md",
       "computedHash": "c4c1dc3cb6d4ece40d11e6e8426ce0d9d2ede641727b388356948d42c610cb6f"
     },
+    "performance-campaign": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/performance-campaign/SKILL.md",
+      "computedHash": "b09cac58ec9ed56efbff604508f20b9887c4d301a523da459f0ffb53baa74345"
+    },
     "prototype": {
       "source": "tylerdurrett/skills",
       "sourceType": "github",
@@ -114,6 +132,12 @@
       "sourceType": "github",
       "skillPath": "skills/research/SKILL.md",
       "computedHash": "6ee057be4b99f04c7a658824e933ac45348e01613447f89729dd7c6a6de2cdd2"
+    },
+    "secure": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/secure/SKILL.md",
+      "computedHash": "929e46424c959c3a5d618fb10e1fe543b7203c2c92324dfa6fdc2b3364069ee6"
     },
     "setup-tdog-skills": {
       "source": "tylerdurrett/skills",
@@ -144,6 +168,12 @@
       "sourceType": "github",
       "skillPath": "skills/triage/SKILL.md",
       "computedHash": "60e64ab198d9750b9109139d08940926c46d6cf7581958c81a73882db9bda8ff"
+    },
+    "update-skills": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/update-skills/SKILL.md",
+      "computedHash": "34dc0d21cd79c5b3cfbcebc830822323b2b9909bd67308934dd94b099fe77088"
     },
     "wayfinder": {
       "source": "tylerdurrett/skills",

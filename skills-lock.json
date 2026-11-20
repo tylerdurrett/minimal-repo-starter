@@ -7,6 +7,12 @@
       "skillPath": "skills/audit/SKILL.md",
       "computedHash": "f99a00ea5cfe22ac81cce40d8b23a08972dc74d75b3ee35feb096e5f23e18433"
     },
+    "auto-feature": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/auto-feature/SKILL.md",
+      "computedHash": "bfa412b36f781d976758f382e6f6d89fe8af4c8344a60f0892c8690986f236a3"
+    },
     "backport-skill": {
       "source": "tylerdurrett/skills",
       "sourceType": "github",
@@ -41,7 +47,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/decompose/SKILL.md",
-      "computedHash": "444e58cdefb91fafadb65f27d90b4c1e5a2c0ad12caf0217354335f47b5f5788"
+      "computedHash": "d7e3159b0b1314eb4f0fcdbae950fee1c1f926c9ac0b75eedf5fdfed4ff23203"
     },
     "diagnose": {
       "source": "tylerdurrett/skills",
@@ -54,6 +60,12 @@
       "sourceType": "github",
       "skillPath": "skills/domain-modeling/SKILL.md",
       "computedHash": "ddbb9db36d0c874dd94c72d4ed5eba6651118387f6812c296219d6aa81afc865"
+    },
+    "easy-auto": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/easy-auto/SKILL.md",
+      "computedHash": "72cc0ce50d5698941f888be953e9015dccf578992f24ce366899d2c3ee642b7e"
     },
     "explainer-video": {
       "source": "tylerdurrett/skills",

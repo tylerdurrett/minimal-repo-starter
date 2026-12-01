@@ -145,6 +145,12 @@
       "skillPath": "skills/secure/SKILL.md",
       "computedHash": "929e46424c959c3a5d618fb10e1fe543b7203c2c92324dfa6fdc2b3364069ee6"
     },
+    "secure-packages": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/secure-packages/SKILL.md",
+      "computedHash": "cb75f15c9a59d6cafd323f78b617442b01243eaf7e41c51c8d88e9d004f3a52a"
+    },
     "setup-tdog-skills": {
       "source": "tylerdurrett/skills",
       "sourceType": "github",

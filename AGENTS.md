@@ -4,6 +4,8 @@ Any instructions in this file must be VERY concise since this loads in every age
 
 KISS, YAGNI. We avoid overengineering, preferring elegant solutions.
 
+For development setup, use [secure-packages](.agents/skills/secure-packages/SKILL.md) before recommending or installing dependencies, including browser system libraries.
+
 ## Agent skills
 
 This repo uses the tdog engineering skill set; its conventions live under [docs/agents/](docs/agents/) — read [docs/agents/README.md](docs/agents/README.md) first. Specs are GitHub issues on `tylerdurrett/experiment-harness`.

@@ -79,7 +79,7 @@ this hierarchy.
 
 **Per task**, once a leaf is ready:
 
-6. **`/easy-auto`** implements the task end-to-end on a branch off its
+6. **`/auto-slice`** implements the task end-to-end on a branch off its
    parent's integration branch, then opens a PR for review. It can also
    take a whole slice in one run.
 7. **`/finish`** lands the PR, closes the task, prunes the local branch.

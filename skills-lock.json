@@ -5,13 +5,19 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/audit/SKILL.md",
-      "computedHash": "b44d21d014c1b9a3a8bbffddbca85ba11751d15a97093586c6cb87fc883524ea"
+      "computedHash": "9fc9a12c854e7307317d1f682ef929acb9a8c5e2c45ab6cbfcebf28286f1fcb9"
     },
     "auto-feature": {
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/auto-feature/SKILL.md",
-      "computedHash": "bfa412b36f781d976758f382e6f6d89fe8af4c8344a60f0892c8690986f236a3"
+      "computedHash": "2c37e83d02f7b29c907587eba06fa13d00845708d77a4d509fe2f8ded92a1632"
+    },
+    "auto-slice": {
+      "source": "tylerdurrett/skills",
+      "sourceType": "github",
+      "skillPath": "skills/auto-slice/SKILL.md",
+      "computedHash": "446623ed0395c591173316d6331dd089b049dafad007f7938116c10f54f6a934"
     },
     "backport-skill": {
       "source": "tylerdurrett/skills",
@@ -23,7 +29,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/check/SKILL.md",
-      "computedHash": "bb51f7a6824b834560ba374b91f82199eba7e360aaca7953165b80788b538b54"
+      "computedHash": "d51a91dfa524ba0c548da128689288735ba4f21b56de92531a6b1c3f51f7ab05"
     },
     "chrome-devtools": {
       "source": "tylerdurrett/skills",
@@ -47,7 +53,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/decompose/SKILL.md",
-      "computedHash": "d7e3159b0b1314eb4f0fcdbae950fee1c1f926c9ac0b75eedf5fdfed4ff23203"
+      "computedHash": "51f97f49db35b4531ac4b5e329e96b555c879c407a36754bdf6d8a26f3ece776"
     },
     "diagnose": {
       "source": "tylerdurrett/skills",
@@ -61,12 +67,6 @@
       "skillPath": "skills/domain-modeling/SKILL.md",
       "computedHash": "ddbb9db36d0c874dd94c72d4ed5eba6651118387f6812c296219d6aa81afc865"
     },
-    "easy-auto": {
-      "source": "tylerdurrett/skills",
-      "sourceType": "github",
-      "skillPath": "skills/easy-auto/SKILL.md",
-      "computedHash": "72cc0ce50d5698941f888be953e9015dccf578992f24ce366899d2c3ee642b7e"
-    },
     "explainer-video": {
       "source": "tylerdurrett/skills",
       "sourceType": "github",
@@ -77,7 +77,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/finish/SKILL.md",
-      "computedHash": "531348f2d9782d69efdec94bb7d7de31324b0c2cf368a147d125b6d7d9352933"
+      "computedHash": "91b18d4d94f8d48f06dc7cc42d21554a8ff95a73db638f69572423be1fbf30fa"
     },
     "grill-me": {
       "source": "tylerdurrett/skills",
@@ -101,7 +101,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/how-to-use/SKILL.md",
-      "computedHash": "2e5d30636ce57a39fb1db7c998236becdbda4fe4079780a953892c5d1049c8a1"
+      "computedHash": "ad5648cbb2f1c19803bdf6b4a22b5391ce26246b6d13ff7653cc5c72e0768811"
     },
     "humanize": {
       "source": "tylerdurrett/skills",
@@ -131,7 +131,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/prototype/SKILL.md",
-      "computedHash": "edae44ede74051bdbe25b3ad240f67ff5977933a774a969f32e75245128dcfb6"
+      "computedHash": "c5b5f717adc28cc94dff07045ba174214257046aef857bda2295780734e9198c"
     },
     "research": {
       "source": "tylerdurrett/skills",
@@ -155,7 +155,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/setup-tdog-skills/SKILL.md",
-      "computedHash": "e2047237861b7c924ef3e03e8a64c56fd01acd90ea81eede437d874d8cb1fcc2"
+      "computedHash": "d22de28992e966bfbf7cd17b0d354f0b757df81c3e33dc96e104217d4d7fa987"
     },
     "tdd": {
       "source": "tylerdurrett/skills",
@@ -173,7 +173,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/triage/SKILL.md",
-      "computedHash": "60e64ab198d9750b9109139d08940926c46d6cf7581958c81a73882db9bda8ff"
+      "computedHash": "abf7f1652f525d09fd731f60e0bf6cc6a00f429db515b415ed9b327409650bc7"
     },
     "update-skills": {
       "source": "tylerdurrett/skills",

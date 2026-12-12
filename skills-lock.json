@@ -5,7 +5,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/audit/SKILL.md",
-      "computedHash": "ee711657cf5a1a16bd7d9365fec40b95bd927dbf3880b72cb23be1dda1836663"
+      "computedHash": "f85449c9726e58de1d4524d7afe18c74f93f1462424b1fe8b741ebebf2ecc98b"
     },
     "auto-feature": {
       "source": "tylerdurrett/skills",
@@ -29,7 +29,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/check/SKILL.md",
-      "computedHash": "f467043ec1d2328b8db08483db778bdfd92b26e4a2975d710eca72ceb1edfaf5"
+      "computedHash": "2e960e883abf1b73329c7b300c35bfb3b43fbaa23f3929bf20298e16a459e9c4"
     },
     "chrome-devtools": {
       "source": "tylerdurrett/skills",
@@ -53,7 +53,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/decompose/SKILL.md",
-      "computedHash": "51f97f49db35b4531ac4b5e329e96b555c879c407a36754bdf6d8a26f3ece776"
+      "computedHash": "db75aca06d256df7c8d602597ada9be098417289d0fdbb44d7e9402595370db2"
     },
     "diagnose": {
       "source": "tylerdurrett/skills",
@@ -101,7 +101,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/how-to-use/SKILL.md",
-      "computedHash": "e8279a196d96e570fd38118716ac1b441203b66bd5eaa2921f2c46a5b557807c"
+      "computedHash": "b44d33db1900d84748686999c179cfce3a40c18160319a8aba3987189687b7a9"
     },
     "humanize": {
       "source": "tylerdurrett/skills",
@@ -155,7 +155,7 @@
       "source": "tylerdurrett/skills",
       "sourceType": "github",
       "skillPath": "skills/setup-tdog-skills/SKILL.md",
-      "computedHash": "86f7160dd476499f4bc24dca264d26d8b7f79cd988c898b9b96fc5166451e98f"
+      "computedHash": "d0ebc7c8c63ae20851d567633c59cab812d9a48931e3a407814e957ded2f32a5"
     },
     "tdd": {
       "source": "tylerdurrett/skills",

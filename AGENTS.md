@@ -8,4 +8,4 @@ For development setup, use [secure-packages](.agents/skills/secure-packages/SKIL
 
 ## Agent skills
 
-This repo uses the tdog engineering skill set; its conventions live under [docs/agents/](docs/agents/) — read [docs/agents/README.md](docs/agents/README.md) first. Specs are GitHub issues on `tylerdurrett/experiment-harness`.
+Before using tracker skills in a new project, run [setup-tdog-skills](.agents/skills/setup-tdog-skills/SKILL.md) to verify the project's GitHub repository and set up its workflow. Once configured, read `docs/agents/README.md` first.
